@@ -5,7 +5,7 @@ import ratting from "../assets/ratting.png";
 // import ajay from "../assets/ajay.png";
 // import raj from "../assets/raj.jpeg";
 
-import ajay from "../assets/Ajay.png";
+import ajay from "../assets/ajay.png";
 import raj from "../assets/Raj.jpeg";
 import { FaArrowTrendUp } from "react-icons/fa6";
 import { GiPerpendicularRings } from "react-icons/gi";
