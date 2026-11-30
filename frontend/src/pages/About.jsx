@@ -2,8 +2,8 @@ import "./About.css";
 
 import { IoIosReturnRight } from "react-icons/io";
 import ratting from "../assets/ratting.png";
-import ajay from "../assets/Ajay.png";
-import raj from "../assets/Raj.jpeg";
+import ajay from "../assets/ajay.png";
+import raj from "../assets/raj.jpeg";
 import { FaArrowTrendUp } from "react-icons/fa6";
 import { GiPerpendicularRings } from "react-icons/gi";
 import { FaAdjust } from "react-icons/fa";
@@ -176,13 +176,13 @@ Perfect Score
   <div className="self-card">
 
     <div className="img">
- <img src={ajay} alt="Ajay" />
+ <img src={ajay} alt="ajay" />
  <h6>Ajay KUmar</h6>
  <span>Director</span>
     </div>
 
 <div className="raj">
- <img src={raj} alt="Raj" />
+ <img src={raj} alt="raj" />
  <h6>Rajkamal Sharma</h6>
  <span>CEO</span>
  </div>
