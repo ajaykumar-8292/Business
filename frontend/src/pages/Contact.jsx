@@ -21,11 +21,43 @@ const handleChange = (e) => {
   });
 };
 
+// const handleSubmit = async (e) => {
+//   e.preventDefault();
+
+//   try {
+//     const response = await fetch("http://localhost:5000/api/contact", {
+//       method: "POST",
+//       headers: {
+//         "Content-Type": "application/json",
+//       },
+//       body: JSON.stringify(formData),
+//     });
+
+//     const data = await response.json();
+
+//     alert(data.message);
+
+//     setFormData({
+//       name: "",
+//       email: "",
+//       phone: "",
+//       subject: "",
+//       message: "",
+//     });
+//   } catch (error) {
+//     console.error(error);
+//     alert("Backend server connect nahi hua");
+//   }
+// };
+
+
+
+
 const handleSubmit = async (e) => {
   e.preventDefault();
 
   try {
-    const response = await fetch("http://localhost:5000/api/contact", {
+    const response = await fetch("https://webnest-backend-piwk.onrender.com/api/contact", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -34,6 +66,11 @@ const handleSubmit = async (e) => {
     });
 
     const data = await response.json();
+
+    if (!response.ok) {
+      alert(data.message || "Something went wrong!");
+      return;
+    }
 
     alert(data.message);
 
@@ -44,11 +81,13 @@ const handleSubmit = async (e) => {
       subject: "",
       message: "",
     });
+
   } catch (error) {
-    console.error(error);
-    alert("Backend server connect nahi hua");
+    console.error("API Error:", error);
+    alert("Backend server connect nahi hua!");
   }
 };
+
 
 
 
@@ -99,7 +138,7 @@ const handleSubmit = async (e) => {
 
   <div className="mb-5  bg-gray-800">
     <label htmlFor="subject-alternative" class="block mb-2.5 text-3xl font-medium text-heading text-white ">Enter Subject</label>
-    <input type="text"   name="subject"  value={formData.subjecy}    onChange={handleChange}id="subject-alternative" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body text-white rounded-lg " placeholder=" Enter Your Subject"  required />
+    <input type="text"   name="subject"  value={formData.subject}    onChange={handleChange}id="subject-alternative" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow placeholder:text-body text-white rounded-lg " placeholder=" Enter Your Subject"  required />
   </div>
 
 
