@@ -1,11 +1,61 @@
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+// import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
+
+// import Navbar from "./components/Navbar";
+// import Footer from "./components/Footer";
+
+
+
+
+// import Home from "./pages/Home";
+// import About from "./pages/About";
+// import Products from "./pages/Products";
+// import Contact from "./pages/Contact";
+// import Login from "./pages/Login";
+// import Services from "./pages/Services";
+
+// function App() {
+
+
+
+
+
+
+//   return (
+
+//     <BrowserRouter basename="/demo-project">
+
+//       <Navbar />
+     
+//       <Routes>
+//         <Route path="/" element={<Home />} />
+//         <Route path="/about" element={<About />} />
+//         <Route path="/products" element={<Products />} />
+//         <Route path="/contact" element={<Contact />} />
+//         <Route path="/login" element={<Login />} />
+//         <Route path="/services" element={<Services />} />
+//       </Routes>
+
+
+
+
+
+
+// <Footer />
+//     </BrowserRouter>
+//   );
+// }
+
+// export default App;
+
+
+
+
+
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-
-
-
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -15,17 +65,10 @@ import Login from "./pages/Login";
 import Services from "./pages/Services";
 
 function App() {
-
-
-
-
-
-
   return (
-     <BrowserRouter basename="/demo-project">
-
+    <BrowserRouter>
       <Navbar />
-     
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -35,12 +78,7 @@ function App() {
         <Route path="/services" element={<Services />} />
       </Routes>
 
-
-
-
-
-
-<Footer />
+      <Footer />
     </BrowserRouter>
   );
 }
